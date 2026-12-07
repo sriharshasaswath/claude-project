@@ -28,5 +28,24 @@
     "name": "Lokal",
     "ats": "workable",
     "slug": "lokal-app"
+  },
+  {
+    "name": "Meesho",
+    "ats": "lever",
+    "slug": "meesho"
+  },
+  {
+    "name": "Procter & Gamble",
+    "ats": "workday",
+    "host": "pg.wd5.myworkdayjobs.com",
+    "tenant": "pg",
+    "site": "1000"
+  },
+  {
+    "name": "Revvity",
+    "ats": "workday",
+    "host": "revvity.wd103.myworkdayjobs.com",
+    "tenant": "revvity",
+    "site": "External"
   }
 ]

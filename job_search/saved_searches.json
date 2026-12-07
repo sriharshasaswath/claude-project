@@ -1,109 +1,154 @@
 [
-  {
-    "name": "supply chain internship",
-    "query": "supply chain internship, last 14 days",
-    "keywords": [
-      "supply chain",
-      "SCM",
-      "demand planning",
-      "inventory",
-      "procurement",
-      "logistics",
-      "S&OP",
-      "operations",
-      "materials management",
-      "warehouse",
-      "sourcing",
-      "planning"
-    ],
-    "type": "internship",
-    "locations": [
-      "India",
-      "remote"
-    ],
-    "days": 14,
-    "posted_since": "2026-10-22",
-    "level": "student / MBA intern (MBA at IIT Kanpur, 2026-28; B.Tech Mechanical; 2.5 yrs Wipro)",
-    "exclude": [
-      "senior",
-      "manager",
-      "director",
-      "lead",
-      "sales",
-      "full-time only"
-    ],
-    "last_run": "2026-11-05"
-  },
-  {
-    "name": "MBA internship",
-    "query": "MBA internship, last 14 days",
-    "keywords": [
-      "MBA intern",
-      "MBA internship",
-      "summer internship 2027",
-      "winter internship",
-      "live project",
-      "management trainee intern",
-      "strategy intern",
-      "operations intern",
-      "supply chain intern",
-      "consulting intern",
-      "business analyst intern",
-      "product management intern",
-      "finance intern",
-      "marketing intern",
-      "HR intern"
-    ],
-    "type": "internship",
-    "locations": [
-      "India",
-      "remote"
-    ],
-    "days": 14,
-    "posted_since": "2026-10-22",
-    "level": "MBA student (IIT Kanpur, 2026-28); prior 2.5 yrs work experience",
-    "exclude": [
-      "full-time",
-      "senior",
-      "manager",
-      "director",
-      "fee-based programs",
-      "unpaid course-style 'internships'"
-    ],
-    "last_run": "2026-11-05"
-  },
-  {
-    "name": "MBA live projects / capstone",
-    "query": "capstone / live project / MBA",
-    "keywords": [
-      "live project",
-      "capstone",
-      "MBA project",
-      "short-term project",
-      "winter project",
-      "part-time project",
-      "consulting project",
-      "project intern",
-      "MBA intern",
-      "strategy project",
-      "operations project",
-      "supply chain project",
-      "market research project"
-    ],
-    "type": "internship",
-    "locations": [
-      "India",
-      "remote"
-    ],
-    "days": 30,
-    "posted_since": "2026-10-16",
-    "level": "MBA student (IIT Kanpur, 2026-28); 2.5 yrs work experience",
-    "exclude": [
-      "full-time",
-      "senior",
-      "fee-based programs",
-      "certificate courses"
-    ],
-    "last_run": "2026-11-15"
-  }
+ {
+  "name": "supply chain internship",
+  "query": "supply chain internship, last 14 days",
+  "keywords": [
+   "supply chain",
+   "SCM",
+   "demand planning",
+   "inventory",
+   "procurement",
+   "logistics",
+   "S&OP",
+   "operations",
+   "materials management",
+   "warehouse",
+   "sourcing",
+   "planning"
+  ],
+  "type": "internship",
+  "locations": [
+   "India",
+   "remote"
+  ],
+  "days": 14,
+  "posted_since": "2026-10-22",
+  "level": "student / MBA intern (MBA at IIT Kanpur, 2026-28; B.Tech Mechanical; 2.5 yrs Wipro)",
+  "exclude": [
+   "senior",
+   "manager",
+   "director",
+   "lead",
+   "sales",
+   "full-time only"
+  ],
+  "last_run": "2026-11-05"
+ },
+ {
+  "name": "MBA internship",
+  "query": "MBA internship, last 14 days",
+  "keywords": [
+   "MBA intern",
+   "MBA internship",
+   "summer internship 2027",
+   "winter internship",
+   "live project",
+   "management trainee intern",
+   "strategy intern",
+   "operations intern",
+   "supply chain intern",
+   "consulting intern",
+   "business analyst intern",
+   "product management intern",
+   "finance intern",
+   "marketing intern",
+   "HR intern"
+  ],
+  "type": "internship",
+  "locations": [
+   "India",
+   "remote"
+  ],
+  "days": 14,
+  "posted_since": "2026-10-22",
+  "level": "MBA student (IIT Kanpur, 2026-28); prior 2.5 yrs work experience",
+  "exclude": [
+   "full-time",
+   "senior",
+   "manager",
+   "director",
+   "fee-based programs",
+   "unpaid course-style 'internships'"
+  ],
+  "last_run": "2026-11-05"
+ },
+ {
+  "name": "MBA live projects / capstone",
+  "query": "capstone / live project / MBA",
+  "keywords": [
+   "live project",
+   "capstone",
+   "MBA project",
+   "short-term project",
+   "winter project",
+   "part-time project",
+   "consulting project",
+   "project intern",
+   "MBA intern",
+   "strategy project",
+   "operations project",
+   "supply chain project",
+   "market research project"
+  ],
+  "type": "internship",
+  "locations": [
+   "India",
+   "remote"
+  ],
+  "days": 30,
+  "posted_since": "2026-10-16",
+  "level": "MBA student (IIT Kanpur, 2026-28); 2.5 yrs work experience",
+  "exclude": [
+   "full-time",
+   "senior",
+   "fee-based programs",
+   "certificate courses"
+  ],
+  "last_run": "2026-11-15"
+ },
+ {
+  "name": "MBA summer internship",
+  "query": "MBA internship / summer internship",
+  "keywords": [
+   "summer internship",
+   "summer intern 2027",
+   "MBA intern",
+   "MBA internship",
+   "SIP",
+   "summer associate",
+   "management intern",
+   "strategy intern",
+   "operations intern",
+   "supply chain intern",
+   "procurement intern",
+   "business analyst intern",
+   "consulting intern",
+   "product management intern",
+   "program management intern",
+   "founder's office intern",
+   "finance intern",
+   "marketing intern",
+   "HR intern"
+  ],
+  "type": "internship",
+  "locations": [
+   "India",
+   "remote"
+  ],
+  "days": 30,
+  "posted_since": "2026-11-07",
+  "timing": "Summer 2027 (roughly April-June 2027, 8-10 weeks) preferred; also current/winter internships open now",
+  "level": "MBA student (IIT Kanpur, 2026-28, first year); B.Tech Mechanical; 2.5 yrs Wipro work experience",
+  "exclude": [
+   "full-time",
+   "senior",
+   "manager",
+   "director",
+   "fee-based programs",
+   "certificate courses",
+   "unpaid course-style internships",
+   "undergraduate-only"
+  ],
+  "last_run": "2026-12-07"
+ }
 ]

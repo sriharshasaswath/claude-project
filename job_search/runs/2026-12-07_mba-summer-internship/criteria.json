@@ -1,0 +1,12 @@
+{
+  "name": "MBA summer internship",
+  "query": "MBA internship / summer internship",
+  "keywords": ["summer internship", "summer intern 2027", "MBA intern", "MBA internship", "SIP", "summer associate", "management intern", "strategy intern", "operations intern", "supply chain intern", "procurement intern", "business analyst intern", "consulting intern", "product management intern", "program management intern", "founder's office intern", "finance intern", "marketing intern", "HR intern"],
+  "type": "internship",
+  "locations": ["India", "remote"],
+  "days": 30,
+  "posted_since": "2026-11-07",
+  "timing": "Summer 2027 (roughly April-June 2027, 8-10 weeks) preferred; also current/winter internships open now",
+  "level": "MBA student (IIT Kanpur, 2026-28, first year); B.Tech Mechanical; 2.5 yrs Wipro work experience",
+  "exclude": ["full-time", "senior", "manager", "director", "fee-based programs", "certificate courses", "unpaid course-style internships", "undergraduate-only"]
+}
